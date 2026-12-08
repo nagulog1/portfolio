@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nataraj VK</title>
+<meta name="description" content="Nataraj VK, B.Tech CSE (IoT) student building full-stack apps, machine-learning models and connected hardware.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23141414'/><text x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23f7f6f2' text-anchor='middle'>N</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f7f6f2;
+    --fg: #141414;
+    --muted: #6b6a66;
+    --rule: #e2e0da;
+    --serif: "Newsreader", Georgia, "Times New Roman", serif;
+    --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #111110; --fg: #ecebe6; --muted: #8e8d88; --rule: #2a2a28; }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg); color: var(--fg);
+    font: 400 16px/1.65 var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  ::selection { background: var(--fg); color: var(--bg); }
+  .page { max-width: 640px; margin: 0 auto; padding: 96px 24px 64px; }
+
+  header h1 {
+    font: 400 clamp(40px, 7vw, 56px)/1.05 var(--serif);
+    letter-spacing: -0.02em;
+  }
+  header .role { margin-top: 10px; color: var(--muted); }
+  header .intro {
+    margin-top: 40px;
+    font: 400 22px/1.5 var(--serif);
+    letter-spacing: -0.005em;
+  }
+  header .intro em { font-style: italic; }
+  .links { margin-top: 28px; display: flex; gap: 24px; flex-wrap: wrap; font-size: 15px; }
+  .links a, .u {
+    border-bottom: 1px solid var(--rule);
+    transition: border-color .2s;
+  }
+  .links a:hover, .u:hover { border-color: var(--fg); }
+
+  section { margin-top: 88px; }
+  h2 {
+    font: 500 12px/1 var(--sans);
+    text-transform: uppercase; letter-spacing: .12em;
+    color: var(--muted);
+    margin-bottom: 28px;
+  }
+
+  .work { list-style: none; }
+  .work li { padding: 28px 0; border-top: 1px solid var(--rule); }
+  .work li:last-child { border-bottom: 1px solid var(--rule); }
+  .work .top { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
+  .work h3 { font: 400 26px/1.2 var(--serif); letter-spacing: -0.01em; }
+  .work .kind { font-size: 13px; color: var(--muted); white-space: nowrap; }
+  .work p { margin-top: 10px; }
+  .work .meta { margin-top: 12px; font-size: 13px; color: var(--muted); }
+  .work .acts { margin-top: 14px; display: flex; gap: 20px; font-size: 14px; }
+  .work .acts a::after { content: " ↗"; color: var(--muted); }
+
+  .more { list-style: none; }
+  .more a {
+    display: grid; grid-template-columns: 1fr auto; gap: 4px 16px;
+    padding: 16px 0; border-top: 1px solid var(--rule);
+  }
+  .more li:last-child a { border-bottom: 1px solid var(--rule); }
+  .more .n { font-weight: 500; }
+  .more .t { font-size: 13px; color: var(--muted); text-align: right; }
+  .more .d { grid-column: 1 / -1; color: var(--muted); font-size: 15px; }
+  .more a:hover .n { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+
+  dl.skills { display: grid; grid-template-columns: 140px 1fr; gap: 14px 16px; }
+  dl.skills dt { color: var(--muted); font-size: 15px; }
+
+  .edu h3 { font: 400 22px/1.3 var(--serif); }
+  .edu p { color: var(--muted); margin-top: 4px; }
+
+  .contact p { font: 400 22px/1.5 var(--serif); }
+
+  footer {
+    margin-top: 96px; padding-top: 20px; border-top: 1px solid var(--rule);
+    display: flex; justify-content: space-between; font-size: 13px; color: var(--muted);
+  }
+
+  a:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; border-radius: 2px; }
+
+  @media (max-width: 520px) {
+    .page { padding-top: 64px; }
+    header .intro, .contact p { font-size: 20px; }
+    .work .top { flex-direction: column; gap: 2px; }
+    dl.skills { grid-template-columns: 1fr; gap: 2px; }
+    dl.skills dd { margin-bottom: 12px; }
+    .more .t { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header id="top">
+    <h1>Nataraj VK</h1>
+    <p class="role">B.Tech CSE (IoT) student</p>
+    <p class="intro">I build software end to end: full-stack apps, machine-learning models measured on held-out data, and <em>hardware that talks to the cloud.</em></p>
+    <nav class="links" aria-label="Profiles">
+      <a href="https://github.com/nagulog1" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/nataraj-v-k-3539b831b/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#work">Work</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="work" aria-labelledby="work-h">
+      <h2 id="work-h">Selected work</h2>
+      <ul class="work">
+        <li>
+          <div class="top"><h3>RideLog</h3><span class="kind">Web + Android</span></div>
+          <p>A ride diary that fills itself in. Tap Start, ride, hold Stop: it draws your route on a real map, times it and pins every spot where you braked hard. Works offline and keeps recording GPS with the screen off.</p>
+          <p class="meta">React · TypeScript · MapLibre · Capacitor · Hono · Postgres</p>
+          <div class="acts"><a class="u" href="https://ridelog-lime.vercel.app" target="_blank" rel="noopener">Live app</a><a class="u" href="https://github.com/nagulog1/Ridelog" target="_blank" rel="noopener">Source</a></div>
+        </li>
+        <li>
+          <div class="top"><h3>PhishGuard</h3><span class="kind">ML · Chrome extension</span></div>
+          <p>Warns you before you click a phishing link, with a green, amber or red badge and the top reasons from SHAP. 99.4% precision at red and ROC-AUC 0.959 on 101k held-out URLs.</p>
+          <p class="meta">Python · XGBoost · SHAP · FastAPI</p>
+          <div class="acts"><a class="u" href="https://github.com/nagulog1/PhishGuard" target="_blank" rel="noopener">Source</a></div>
+        </li>
+        <li>
+          <div class="top"><h3>RepoLens</h3><span class="kind">AI developer tool</span></div>
+          <p>Connect a GitHub repo, ask how it works and get streamed answers that cite the source. Every pull request gets an automatic review for security and performance issues.</p>
+          <p class="meta">TypeScript · React · Express · MongoDB · Claude API</p>
+          <div class="acts"><a class="u" href="https://github.com/nagulog1/Repolens-" target="_blank" rel="noopener">Source</a></div>
+        </li>
+        <li>
+          <div class="top"><h3>DevDeck</h3><span class="kind">Web + mobile</span></div>
+          <p>One shareable developer card. Link GitHub, LeetCode and Codeforces and share your stats, projects and badges in one place, on the web, iOS and Android.</p>
+          <p class="meta">React 19 · Express · PostgreSQL · Expo</p>
+          <div class="acts"><a class="u" href="https://devdeck-t9ed.onrender.com" target="_blank" rel="noopener">Live app</a><a class="u" href="https://github.com/nagulog1/DevDeck" target="_blank" rel="noopener">Source</a></div>
+        </li>
+        <li>
+          <div class="top"><h3>FitMon</h3><span class="kind">Computer vision · IoT</span></div>
+          <p>Checks bicep-curl form through a webcam: counts reps, scores posture on each one and warns when your elbow drifts. A wrist band with a force sensor adds grip pressure to the score.</p>
+          <p class="meta">MediaPipe · React · Node.js · Socket.IO · C++</p>
+          <div class="acts"><a class="u" href="https://github.com/nagulog1/Internship_Fitmon" target="_blank" rel="noopener">Source</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="more-h">
+      <h2 id="more-h">Also</h2>
+      <ul class="more">
+        <li><a href="https://github.com/nagulog1/iot-rnn-lstm-gru" target="_blank" rel="noopener"><span class="n">RNN vs LSTM vs GRU for IoT</span><span class="t">Keras · JAX</span><span class="d">Course study on real sensor data, weighing accuracy against edge-device cost. GRU reached 96.1% on occupancy.</span></a></li>
+        <li><a href="https://github.com/nagulog1/Realtime-Chat-app" target="_blank" rel="noopener"><span class="n">Relay chat</span><span class="t">Socket.IO · MongoDB</span><span class="d">Real-time chat with rooms, private messages, typing indicators and presence.</span></a></li>
+        <li><a href="https://github.com/nagulog1/Unio" target="_blank" rel="noopener"><span class="n">Uni-O</span><span class="t">Next.js · Prisma</span><span class="d">Hackathons, coding challenges, teams and a leaderboard for college students.</span></a></li>
+        <li><a href="https://github.com/nagulog1/Saas-landing-signup" target="_blank" rel="noopener"><span class="n">Meshwatch sign-up</span><span class="t">Express · MongoDB</span><span class="d">SaaS landing page with an email-verified sign-up flow and a leads admin.</span></a></li>
+        <li><a href="https://github.com/nagulog1/Filetransfer" target="_blank" rel="noopener"><span class="n">Secure file transfer</span><span class="t">Spring Boot · React</span><span class="d">File transfer system with a Spring Boot API and a React front end.</span></a></li>
+        <li><a href="https://github.com/nagulog1/movie-booking-app-" target="_blank" rel="noopener"><span class="n">Movie booking</span><span class="t">React · Express</span><span class="d">Browse films, pick seats across show times and manage bookings.</span></a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="skills-h">
+      <h2 id="skills-h">Tools</h2>
+      <dl class="skills">
+        <dt>Languages</dt><dd>TypeScript, Python, Java, C++</dd>
+        <dt>Web &amp; mobile</dt><dd>React, Next.js, Expo, Node.js, Express, Hono, FastAPI, Spring Boot</dd>
+        <dt>Data</dt><dd>PostgreSQL, MongoDB, Prisma</dd>
+        <dt>ML</dt><dd>XGBoost, SHAP, Keras, MediaPipe, RAG</dd>
+        <dt>Hardware</dt><dd>Arduino, force sensors, edge models</dd>
+        <dt>Shipping</dt><dd>Docker, Vercel, Render, GitHub Actions</dd>
+      </dl>
+    </section>
+
+    <section class="edu" aria-labelledby="edu-h">
+      <h2 id="edu-h">Education</h2>
+      <h3>B.Tech, Computer Science &amp; Engineering (IoT)</h3>
+      <p>B.S. Abdur Rahman Crescent Institute of Science &amp; Technology</p>
+    </section>
+
+    <section class="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Contact</h2>
+      <p>The quickest way to see my work is <a class="u" href="https://github.com/nagulog1" target="_blank" rel="noopener">GitHub</a>. For anything else, message me on <a class="u" href="https://www.linkedin.com/in/nataraj-v-k-3539b831b/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Nataraj VK</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</div>
+</body>
+</html>
