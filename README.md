@@ -11,6 +11,6 @@ npm install
 npm run dev
 ```
 
-`npm run build` writes the static site to `dist/`. Vercel builds and deploys every push to `main`.
+`npm run build` writes the static site to `dist/`, which is what Vercel deploys.
 
 React Bits components in `src/rb/` are used under their licence (`src/rb/LICENSE-react-bits.md`).
