@@ -1,7 +1,6 @@
 import Aurora from './rb/Aurora.jsx';
 import BlurText from './rb/BlurText.jsx';
 import CountUp from './rb/CountUp.jsx';
-import ShinyText from './rb/ShinyText.jsx';
 import ScrollVelocity from './rb/ScrollVelocity.jsx';
 import Magnet from './rb/Magnet.jsx';
 import SpotlightCard from './rb/SpotlightCard.jsx';
@@ -110,7 +109,6 @@ function Hero() {
         <Aurora colorStops={[INK, MINT, INK]} amplitude={1.1} blend={0.55} speed={0.6} height={0.5} glow={0.5} mouseInteraction={false} />
       </div>
       <div className="wrap hero-in">
-        <p className="pill"><span className="dot" /> <ShinyText text="Open to internships and entry-level roles" color="rgba(234,240,234,.7)" shineColor={BONE} speed={3} /></p>
         <BlurText as="h1" text="I build software that ships, from the browser to the sensor." className="h1" delay={70} animateBy="words" direction="top" />
         <p className="sub">I'm Nataraj VK, a B.Tech CSE (IoT) student making full-stack apps, honest machine-learning models and hardware that talks to the cloud.</p>
         <div className="cta">
